@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlowCraft Admin — Lead Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="sidebar-logo">GlowCraft<span>Admin Dashboard</span></div>
+  <nav class="sidebar-nav">
+    <div class="sidebar-section">Main</div>
+    <div class="sidebar-item active"><span class="icon">📊</span> Dashboard</div>
+    <div class="sidebar-item" onclick="alert('Coming soon')"><span class="icon">👥</span> All Leads</div>
+    <div class="sidebar-section">Management</div>
+    <div class="sidebar-item" onclick="alert('Coming soon')"><span class="icon">📋</span> Courses</div>
+    <div class="sidebar-item" onclick="alert('Coming soon')"><span class="icon">📅</span> Demo Classes</div>
+    <div class="sidebar-item" onclick="alert('Coming soon')"><span class="icon">📱</span> Campaigns</div>
+    <div class="sidebar-section">Settings</div>
+    <div class="sidebar-item" onclick="alert('Coming soon')"><span class="icon">⚙️</span> Settings</div>
+    <div class="sidebar-item" onclick="window.location='index.html'"><span class="icon">🌐</span> View Website</div>
+  </nav>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+  <div class="top-header">
+    <div>
+      <h1>Lead Dashboard</h1>
+      <p>All student enquiries from your website</p>
+    </div>
+    <div class="header-actions">
+      <button class="btn-export" onclick="exportCSV()">⬇ Export CSV</button>
+      <button class="btn-clear" onclick="clearAllLeads()">🗑 Clear All</button>
+    </div>
+  </div>
+
+  <!-- KPI CARDS -->
+  <div class="kpi-grid">
+    <div class="kpi-card gold">
+      <div class="kpi-label">Total Leads</div>
+      <div class="kpi-value" id="kpi-total">0</div>
+      <div class="kpi-sub">All time enquiries</div>
+    </div>
+    <div class="kpi-card green">
+      <div class="kpi-label">Enrolled</div>
+      <div class="kpi-value" id="kpi-enrolled">0</div>
+      <div class="kpi-sub">Confirmed students</div>
+    </div>
+    <div class="kpi-card blue">
+      <div class="kpi-label">New Today</div>
+      <div class="kpi-value" id="kpi-today">0</div>
+      <div class="kpi-sub">Last 24 hours</div>
+    </div>
+    <div class="kpi-card rose">
+      <div class="kpi-label">Pending</div>
+      <div class="kpi-value" id="kpi-pending">0</div>
+      <div class="kpi-sub">Awaiting follow-up</div>
+    </div>
+  </div>
+
+  <!-- CHARTS -->
+  <div class="charts-row">
+    <div class="chart-card">
+      <h3>📈 Leads by Course</h3>
+      <div class="bar-chart" id="courseChart">
+        <div style="color:rgba(253,246,238,0.2);font-size:0.85rem;text-align:center;padding:20px">No data yet</div>
+      </div>
+    </div>
+    <div class="chart-card">
+      <h3>🗺️ Leads by City</h3>
+      <div class="bar-chart" id="cityChart">
+        <div style="color:rgba(253,246,238,0.2);font-size:0.85rem;text-align:center;padding:20px">No data yet</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FILTERS -->
+  <div class="filters">
+    <input class="filter-input" id="searchInput" type="text" placeholder="🔍  Search by name, phone, email, course...">
+    <select class="filter-input" id="filterCourse" onchange="renderTable()">
+      <option value="">All Courses</option>
+      <option>Makeup Artistry</option>
+      <option>Skin Aesthetics</option>
+      <option>Hair Dressing</option>
+      <option>Nutrition Science</option>
+      <option>Spa Therapies</option>
+      <option>Nail Artistry</option>
+      <option>Esthiology</option>
+    </select>
+    <select class="filter-input" id="filterStatus" onchange="renderTable()">
+      <option value="">All Statuses</option>
+      <option value="new">New</option>
+      <option value="contacted">Contacted</option>
+      <option value="enrolled">Enrolled</option>
+      <option value="lost">Lost</option>
+    </select>
+  </div>
+
+  <!-- TABLE -->
+  <div class="table-wrap">
+    <div class="table-header">
+      <h3>Student Leads</h3>
+      <span class="table-count" id="tableCount">0 records</span>
+    </div>
+    <div id="tableContainer">
+      <div class="empty-state">
+        <div class="empty-icon">📭</div>
+        <p>No leads yet. Leads from your website will appear here automatically.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- DETAIL MODAL -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <h2>Lead Details</h2>
+    <div class="modal-grid" id="modalContent"></div>
+    <button class="modal-close" onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<script src="assets/js/admin.js"></script>
+</body>
+</html>

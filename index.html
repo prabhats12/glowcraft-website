@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlowCraft Institute of Beauty &amp; Nutrition – Shaping Confidence, Transforming Lives</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;0,700;1,300;1,600&family=Syne:wght@400;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="pre-logo">GlowCraft</div>
+  <div class="pre-bar"><div class="pre-fill"></div></div>
+  <div class="pre-tagline">Institute of Beauty & Nutrition</div>
+</div>
+
+<!-- TOAST -->
+<div id="toast"><h4>🔔 New Enquiry!</h4><p id="toast-msg"></p></div>
+
+<!-- TOP BAR (VLCC-style utility strip) -->
+<div id="topbar">
+  <div class="tb-links">
+    <a href="#about">About Us</a>
+    <a href="#franchise">Franchise</a>
+    <a href="#careers">Career</a>
+    <a href="#contact">Contact Us</a>
+    <a href="#student-login">Student Login</a>
+    <a href="#locator">Institute Locator</a>
+    <a href="#enquiry">Enquiry</a>
+  </div>
+  <div class="tb-contact">
+    <span>📞 1800-11-8522</span>
+    <span>📧 <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5c34393030331c3b30332b3f2e3d3a28723532">[email&#160;protected]</a></span>
+  </div>
+</div>
+
+<!-- MAIN NAV -->
+<nav id="mainnav">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-main">GlowCraft<sup style="font-size:.45em;color:var(--rose)">®</sup></div>
+    <div class="nav-logo-sub">Institute of Beauty & Nutrition</div>
+  </a>
+  <div class="nav-center">
+    <!-- Professional Courses dropdown -->
+    <div class="nav-item">
+      <button>Professional Courses <span class="arr">▾</span></button>
+      <div class="dropdown">
+        <a href="#" onclick="openCourse('makeup');return false"><span class="di">💄</span>Makeup Artistry</a>
+        <a href="#" onclick="openCourse('skin');return false"><span class="di">💆</span>Aesthetics & Skin</a>
+        <a href="#" onclick="openCourse('hair');return false"><span class="di">✂️</span>Hair Dressing</a>
+        <a href="#" onclick="openCourse('nutrition');return false"><span class="di">🥗</span>Nutrition</a>
+        <a href="#" onclick="openCourse('spa');return false"><span class="di">🧖</span>Spa Therapies</a>
+        <a href="#" onclick="openCourse('esthio');return false"><span class="di">🌿</span>Esthiology</a>
+        <a href="#" onclick="openCourse('nail');return false"><span class="di">💅</span>Nail Artistry</a>
+        <a href="#" onclick="openCourse('faculty');return false"><span class="di">🎓</span>Faculty Dev. Program</a>
+      </div>
+    </div>
+    <!-- Online Courses dropdown -->
+    <div class="nav-item">
+      <button>Online Courses <span class="arr">▾</span></button>
+      <div class="dropdown">
+        <a href="#courses"><span class="di">🏥</span>Nutritional Gynecology</a>
+        <a href="#courses"><span class="di">💊</span>Diabetes Educator</a>
+        <a href="#courses"><span class="di">📱</span>Digital Marketing</a>
+      </div>
+    </div>
+    <div class="nav-item"><a href="#courses">Degree Courses</a></div>
+    <div class="nav-item"><a href="#certifications">Cert. Partners</a></div>
+    <div class="nav-item"><a href="#placement">Placements</a></div>
+    <div class="nav-item"><a href="#testimonials">Testimonials</a></div>
+  </div>
+  <div class="nav-actions">
+    <button class="nav-btn nav-btn-ghost" onclick="document.getElementById('student-login').scrollIntoView({behavior:'smooth'})">Student Login</button>
+    <button class="nav-btn nav-btn-solid" onclick="document.getElementById('enquiry').scrollIntoView({behavior:'smooth'})">Free Demo Class</button>
+  </div>
+  <div class="hamburger" onclick="toggleMob()" id="hamb">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mobMenu">
+  <button class="mob-close" onclick="toggleMob()">✕</button>
+  <a href="#about" onclick="toggleMob()">About Us</a>
+  <button onclick="openCourse('makeup');toggleMob()">Courses</button>
+  <a href="#placement" onclick="toggleMob()">Placements</a>
+  <a href="#testimonials" onclick="toggleMob()">Testimonials</a>
+  <a href="#locator" onclick="toggleMob()">Find Institute</a>
+  <a href="#student-login" onclick="toggleMob()">Student Login</a>
+  <a href="#careers" onclick="toggleMob()">Careers</a>
+  <a href="#enquiry" onclick="toggleMob()" style="color:var(--g2)">📋 Free Demo Class</a>
+</div>
+
+<!-- ══════════════════════════════════
+     HERO
+══════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-3d-bg"></div>
+  <div class="hero-3d-grid"></div>
+  <div class="hero-orb1"></div>
+  <div class="hero-orb2"></div>
+  <div class="hero-img-right">
+    <img src="https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Beauty students">
+  </div>
+  <div class="hero-content">
+    <div class="hero-pill"><span class="pulse"></span>India's Premier Beauty Institute Since 1989</div>
+    <h1 class="hero-h1">
+      Shaping<br>
+      <span class="line2">Confidence,</span><br>
+      <span class="line3">Transforming</span> Lives.
+    </h1>
+    <p class="hero-sub">Master Makeup, Hair, Skin, Nutrition & Wellness with 30+ years of industry expertise. 1 Million+ alumni placed across 30+ countries.</p>
+    <div class="hero-btns">
+      <a href="#enquiry" class="btn-gold">✦ Book Free Demo Class</a>
+      <a href="#courses" class="btn-outline">Explore 100+ Courses →</a>
+    </div>
+    <div class="hero-stats-row">
+      <div class="hstat"><div class="hstat-num">100+</div><div class="hstat-label">Institutes</div></div>
+      <div class="hstat"><div class="hstat-num">75+</div><div class="hstat-label">Cities</div></div>
+      <div class="hstat"><div class="hstat-num">1M+</div><div class="hstat-label">Alumni Placed</div></div>
+      <div class="hstat"><div class="hstat-num">30+</div><div class="hstat-label">Countries</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>Makeup Artistry</span><span class="sep">✦</span>
+    <span>Hair Dressing</span><span class="sep">✦</span>
+    <span>Skin Aesthetics</span><span class="sep">✦</span>
+    <span>Nutrition Science</span><span class="sep">✦</span>
+    <span>Spa Therapies</span><span class="sep">✦</span>
+    <span>Nail Artistry</span><span class="sep">✦</span>
+    <span>Esthiology</span><span class="sep">✦</span>
+    <span>100% Placement Assistance</span><span class="sep">✦</span>
+    <span>Makeup Artistry</span><span class="sep">✦</span>
+    <span>Hair Dressing</span><span class="sep">✦</span>
+    <span>Skin Aesthetics</span><span class="sep">✦</span>
+    <span>Nutrition Science</span><span class="sep">✦</span>
+    <span>Spa Therapies</span><span class="sep">✦</span>
+    <span>Nail Artistry</span><span class="sep">✦</span>
+    <span>Esthiology</span><span class="sep">✦</span>
+    <span>100% Placement Assistance</span><span class="sep">✦</span>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     ABOUT US
+══════════════════════════════════ -->
+<section id="about" class="section">
+  <div class="about-grid">
+    <div class="about-img-stack reveal-left">
+      <div class="aimg aimg1"><img src="https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Students learning"></div>
+      <div class="aimg aimg2"><img src="https://images.pexels.com/photos/3373716/pexels-photo-3373716.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Makeup class"></div>
+      <div class="aimg aimg3"><img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Hair styling"></div>
+      <div class="about-float-badge"><div class="afb-n">30+</div><div class="afb-l">Years of<br>Expertise</div></div>
+    </div>
+    <div class="about-text reveal" style="transition-delay:.2s">
+      <span class="stag">About Us</span>
+      <h2 class="sh2 light">Shaping <em>Confidence</em>,<br>Transforming Lives</h2>
+      <p class="lead-q">Founded by Mrs. Vandana Luthra, GlowCraft Institute of Beauty is dedicated to nurturing the next generation of beauty and wellness professionals.</p>
+      <p>Backed by over 30 years of industry expertise from the VLCC Group, the school offers a perfect blend of scientific learning and hands-on training in makeup, hair, skincare, nutrition, and wellness.</p>
+      <p>With experienced faculty, advanced infrastructure, and a strong focus on career outcomes including <strong style="color:var(--g2)">100% placement assistance*</strong>, GlowCraft doesn't just teach skills — it builds confidence, transforms passions into professions, and empowers individuals to succeed in a growing global industry.</p>
+      <div class="cert-pills">
+        <span class="cpill">IAO Certified</span>
+        <span class="cpill">Skill India Partner</span>
+        <span class="cpill">NSDC Affiliated</span>
+        <span class="cpill">International Curriculum</span>
+        <span class="cpill">UGC Recognised</span>
+      </div>
+      <div class="about-cta" style="margin-top:32px">
+        <a href="#about" class="btn-gold" style="font-size:.82rem;padding:12px 28px">Know More →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     COURSES
+══════════════════════════════════ -->
+<section id="courses" class="section section-ink">
+  <div class="courses-header">
+    <div>
+      <span class="stag">Courses We Offer</span>
+      <h2 class="sh2 light">100+ Courses &<br><em>Workshops</em></h2>
+      <p style="color:var(--muted);font-size:.85rem;margin-top:10px">Click any course to explore full curriculum, duration & career paths</p>
+    </div>
+    <a href="#enquiry" class="btn-gold" style="align-self:flex-end">Enquire Now →</a>
+  </div>
+
+  <!-- Professional courses 3D grid -->
+  <div style="margin-bottom:20px;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(218,165,32,.4)">— Professional Courses</div>
+  <div class="courses-3d-grid">
+    <div class="course-3d-card reveal" onclick="openCourse('makeup')">
+      <div class="c3d-img"><img src="https://images.pexels.com/photos/3373716/pexels-photo-3373716.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Makeup"></div>
+      <div class="c3d-overlay"></div>
+      <div class="c3d-arrow">→</div>
+      <div class="c3d-content">
+        <div class="c3d-icon">💄</div>
+        <div class="c3d-num">01 / MAKEUP ARTISTRY</div>
+        <div class="c3d-title">Makeup Artistry</div>
+        <div class="c3d-desc">Bridal, editorial, film & fashion makeup taught by Bollywood artists.</div>
+        <div class="c3d-explore">✦ Explore Full Course</div>
+      </div>
+    </div>
+    <div class="course-3d-card reveal" style="transition-delay:.08s" onclick="openCourse('skin')">
+      <div class="c3d-img"><img src="https://images.pexels.com/photos/3985329/pexels-photo-3985329.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Skin"></div>
+      <div class="c3d-overlay"></div>
+      <div class="c3d-arrow">→</div>
+      <div class="c3d-content">
+        <div class="c3d-icon">💆</div>
+        <div class="c3d-num">02 / AESTHETICS & SKIN</div>
+        <div class="c3d-title">Aesthetics & Skin</div>
+        <div class="c3d-desc">Advanced skincare, chemical peels, laser basics & aesthetic procedures.</div>
+        <div class="c3d-explore">✦ Explore Full Course</div>
+      </div>
+    </div>
+    <div class="course-3d-card reveal" style="transition-delay:.16s" onclick="openCourse('hair')">
+      <div class="c3d-img"><img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Hair"></div>
+      <div class="c3d-overlay"></div>
+      <div class="c3d-arrow">→</div>
+      <div class="c3d-content">
+        <div class="c3d-icon">✂️</div>
+        <div class="c3d-num">03 / HAIR DRESSING</div>
+        <div class="c3d-title">Hair Dressing</div>
+        <div class="c3d-desc">Cutting, colouring, balayage, keratin & salon operations mastery.</div>
+        <div class="c3d-explore">✦ Explore Full Course</div>
+      </div>
+    </div>
+    <div class="course-3d-card reveal" style="transition-delay:.24s" onclick="openCourse('nutrition')">
+      <div class="c3d-img"><img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Nutrition"></div>
+      <div class="c3d-overlay"></div>
+      <div class="c3d-arrow">→</div>
+      <div class="c3d-content">
+        <div class="c3d-icon">🥗</div>
+        <div class="c3d-num">04 / NUTRITION</div>
+        <div class="c3d-title">Nutrition Science</div>
+        <div class="c3d-desc">Clinical nutrition, dietetics, sports nutrition & wellness coaching.</div>
+        <div class="c3d-explore">✦ Explore Full Course</div>
+      </div>
+    </div>
+    <div class="course-3d-card reveal" style="transition-delay:.32s" onclick="openCourse('spa')">
+      <div class="c3d-img"><img src="https://images.pexels.com/photos/3757942/pexels-photo-3757942.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Spa"></div>
+      <div class="c3d-overlay"></div>
+      <div class="c3d-arrow">→</div>
+      <div class="c3d-content">
+        <div class="c3d-icon">🧖</div>
+        <div class="c3d-num">05 / SPA THERAPIES</div>
+        <div class="c3d-title">Spa Therapies</div>
+        <div class="c3d-desc">Swedish massage, Ayurveda, hot stone, aromatherapy & 5-star spa skills.</div>
+        <div class="c3d-explore">✦ Explore Full Course</div>
+      </div>
+    </div>
+    <div class="course-3d-card reveal" style="transition-delay:.4s" onclick="openCourse('esthio')">
+      <div class="c3d-img"><img src="https://images.pexels.com/photos/3997386/pexels-photo-3997386.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Esthiology"></div>
+      <div class="c3d-overlay"></div>
+      <div class="c3d-arrow">→</div>
+      <div class="c3d-content">
+        <div class="c3d-icon">🌿</div>
+        <div class="c3d-num">06 / ESTHIOLOGY</div>
+        <div class="c3d-title">Esthiology</div>
+        <div class="c3d-desc">Complete cosmetology science covering skin, hair, nails & wellness management.</div>
+        <div class="c3d-explore">✦ Explore Full Course</div>
+      </div>
+    </div>
+    <div class="course-3d-card reveal" style="transition-delay:.48s" onclick="openCourse('nail')">
+      <div class="c3d-img"><img src="https://images.pexels.com/photos/3997386/pexels-photo-3997386.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Nail"></div>
+      <div class="c3d-overlay"></div>
+      <div class="c3d-arrow">→</div>
+      <div class="c3d-content">
+        <div class="c3d-icon">💅</div>
+        <div class="c3d-num">07 / NAIL ARTISTRY</div>
+        <div class="c3d-title">Nail Artistry</div>
+        <div class="c3d-desc">Extensions, gel, acrylic, 3D art & nail studio business setup.</div>
+        <div class="c3d-explore">✦ Explore Full Course</div>
+      </div>
+    </div>
+    <div class="course-3d-card reveal" style="transition-delay:.56s" onclick="openCourse('faculty')">
+      <div class="c3d-img"><img src="https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Faculty"></div>
+      <div class="c3d-overlay"></div>
+      <div class="c3d-arrow">→</div>
+      <div class="c3d-content">
+        <div class="c3d-icon">🎓</div>
+        <div class="c3d-num">08 / FACULTY DEV.</div>
+        <div class="c3d-title">Faculty Development</div>
+        <div class="c3d-desc">Advanced educator training for aspiring beauty trainers & institute owners.</div>
+        <div class="c3d-explore">✦ Explore Full Course</div>
+      </div>
+    </div>
+    <div class="course-3d-card reveal" onclick="openCourse('diabetes')" style="transition-delay:.6s">
+      <div class="c3d-img"><img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Diabetes"></div>
+      <div class="c3d-overlay"></div>
+      <div class="c3d-arrow">→</div>
+      <div class="c3d-content">
+        <div class="c3d-icon">💊</div>
+        <div class="c3d-num">09 / SPECIAL</div>
+        <div class="c3d-title">Diabetes Educator</div>
+        <div class="c3d-desc">Clinical diabetes management & patient education programme.</div>
+        <div class="c3d-explore">✦ Explore Full Course</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Online courses -->
+  <div style="margin:48px 0 20px;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(218,165,32,.4)">— Online Courses</div>
+  <div class="online-courses-row">
+    <div class="online-card reveal" onclick="openCourse('nutgyn')">
+      <span class="oc-tag">🌐 Online</span>
+      <div class="oc-title">Nutritional Gynecology Course</div>
+      <div class="oc-desc">Women's health nutrition, hormonal balance & reproductive wellness</div>
+    </div>
+    <div class="online-card reveal" style="transition-delay:.1s" onclick="openCourse('diabetes')">
+      <span class="oc-tag">🌐 Online</span>
+      <div class="oc-title">Diabetes Educator Programme</div>
+      <div class="oc-desc">Certified diabetes counsellor training with clinical case studies</div>
+    </div>
+    <div class="online-card reveal" style="transition-delay:.2s" onclick="openCourse('digital')">
+      <span class="oc-tag">🌐 Online</span>
+      <div class="oc-title">Diploma in Digital Marketing</div>
+      <div class="oc-desc">SEO, social media, paid ads & beauty brand digital strategy</div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSE MODAL -->
+<div class="cmod-ov" id="courseModal" onclick="closeCourseOut(event)">
+  <div class="cmod" id="cmodInner">
+    <div class="cmod-top"><button onclick="closeCourse()">✕</button></div>
+    <div id="cmodBody"></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     STATS
+══════════════════════════════════ -->
+<div id="stats">
+  <div class="stats-grid">
+    <div class="sblock reveal"><div class="snum" data-c="100">0</div><div class="slbl">Institutes Pan India</div></div>
+    <div class="sblock reveal" style="transition-delay:.07s"><div class="snum" data-c="100">0</div><div class="slbl">Courses &amp; Workshops</div></div>
+    <div class="sblock reveal" style="transition-delay:.14s"><div class="snum" data-c="100">0</div><div class="slbl">R&amp;D Driven Courses</div></div>
+    <div class="sblock reveal" style="transition-delay:.21s"><div class="snum" data-c="21">0</div><div class="slbl">Years of Operations</div></div>
+    <div class="sblock reveal" style="transition-delay:.28s"><div class="snum" data-c="75">0</div><div class="slbl">Cities</div></div>
+    <div class="sblock reveal" style="transition-delay:.35s"><div class="snum" data-c="15">0</div><div class="slbl">Thousand Students / Year</div></div>
+    <div class="sblock reveal" style="transition-delay:.42s"><div class="snum">1M+</div><div class="slbl">Students Placed</div></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     WHY CHOOSE US
+══════════════════════════════════ -->
+<section id="why" class="section">
+  <div style="text-align:center;max-width:600px;margin:0 auto 56px">
+    <span class="stag">Why Choose GlowCraft Institute</span>
+    <h2 class="sh2 light">Excellence You Can <em>Feel</em></h2>
+  </div>
+  <div class="why-grid">
+    <div class="why-card reveal"><div class="wc-icon">🤸</div><div class="wc-title">Soft Skills Training</div><div class="wc-desc">Communication, grooming, client handling and professional etiquette for a polished career start.</div></div>
+    <div class="why-card reveal" style="transition-delay:.07s"><div class="wc-icon">🏛️</div><div class="wc-title">State-of-the-Art Infrastructure</div><div class="wc-desc">Professional-grade labs, live salon floors, spa treatment rooms and dedicated makeup studios.</div></div>
+    <div class="why-card reveal" style="transition-delay:.14s"><div class="wc-icon">🌍</div><div class="wc-title">World Class Environment</div><div class="wc-desc">International-standard learning environment benchmarked against global beauty academies.</div></div>
+    <div class="why-card reveal" style="transition-delay:.21s"><div class="wc-icon">👩‍🏫</div><div class="wc-title">Well Qualified & Trained Faculty</div><div class="wc-desc">Certified professionals from Bollywood, fashion, hospitality and international beauty brands.</div></div>
+    <div class="why-card reveal" style="transition-delay:.28s"><div class="wc-icon">📋</div><div class="wc-title">Industry Relevant Curriculum</div><div class="wc-desc">Curriculum co-designed with industry partners, updated every year to reflect market demands.</div></div>
+    <div class="why-card reveal" style="transition-delay:.35s"><div class="wc-icon">💈</div><div class="wc-title">Latest Training Equipment</div><div class="wc-desc">Train on the same professional tools and technologies used in top salons and clinics globally.</div></div>
+    <div class="why-card reveal" style="transition-delay:.42s"><div class="wc-icon">🏅</div><div class="wc-title">International Certifications</div><div class="wc-desc">IAO-accredited certificates recognised in 30+ countries — your passport to a global career.</div></div>
+    <div class="why-card reveal" style="transition-delay:.49s"><div class="wc-icon">🤝</div><div class="wc-title">Hands-on Internships</div><div class="wc-desc">Dedicated placement cell with real-world internships at 200+ partner brands before graduation.</div></div>
+    <div class="why-card reveal" style="transition-delay:.56s"><div class="wc-icon">🎯</div><div class="wc-title">100% Placement Assistance*</div><div class="wc-desc">Our placement cell works tirelessly to connect every eligible student with the right opportunity.</div></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     PLACEMENT PARTNERS
+══════════════════════════════════ -->
+<section id="placement" class="section section-ink">
+  <div class="placement-top reveal">
+    <div>
+      <span class="stag">Placement Partners</span>
+      <h2 class="sh2 light">200+ Organizations &<br><em>Still Counting</em></h2>
+      <p style="color:var(--muted);font-size:.85rem;margin-top:10px;max-width:480px">Our alumni are hired by India's and the world's most prestigious beauty, wellness, hospitality & entertainment brands.</p>
+    </div>
+    <a href="#enquiry" class="btn-gold">Apply Now →</a>
+  </div>
+  <div class="ptabs reveal">
+    <button class="ptab active" onclick="showBrands(this,'all')">All Partners</button>
+    <button class="ptab" onclick="showBrands(this,'beauty')">💄 Beauty</button>
+    <button class="ptab" onclick="showBrands(this,'hotel')">🏨 Hospitality</button>
+    <button class="ptab" onclick="showBrands(this,'wellness')">🌿 Wellness</button>
+    <button class="ptab" onclick="showBrands(this,'media')">🎬 Media & Fashion</button>
+    <button class="ptab" onclick="showBrands(this,'retail')">🛍️ Retail</button>
+  </div>
+  <div class="brand-panel active" id="bp-all">
+    <div class="brand-card"><div class="bc-icon">💋</div><div class="bc-name">L'Oréal</div></div>
+    <div class="brand-card"><div class="bc-icon">🌸</div><div class="bc-name">Lakmé</div></div>
+    <div class="brand-card"><div class="bc-icon">🖤</div><div class="bc-name">MAC Cosmetics</div></div>
+    <div class="brand-card"><div class="bc-icon">🏨</div><div class="bc-name">Taj Hotels</div></div>
+    <div class="brand-card"><div class="bc-icon">🌟</div><div class="bc-name">ITC Hotels</div></div>
+    <div class="brand-card"><div class="bc-icon">👑</div><div class="bc-name">Oberoi Group</div></div>
+    <div class="brand-card"><div class="bc-icon">🏩</div><div class="bc-name">Marriott</div></div>
+    <div class="brand-card"><div class="bc-icon">💆</div><div class="bc-name">Kaya Skin Clinic</div></div>
+    <div class="brand-card"><div class="bc-icon">✂️</div><div class="bc-name">Jawed Habib</div></div>
+    <div class="brand-card"><div class="bc-icon">🌺</div><div class="bc-name">VLCC Wellness</div></div>
+    <div class="brand-card"><div class="bc-icon">🎬</div><div class="bc-name">Bollywood Studios</div></div>
+    <div class="brand-card"><div class="bc-icon">💅</div><div class="bc-name">Nykaa</div></div>
+    <div class="brand-card"><div class="bc-icon">🛍️</div><div class="bc-name">Myntra</div></div>
+    <div class="brand-card"><div class="bc-icon">✈️</div><div class="bc-name">Air India</div></div>
+    <div class="brand-card"><div class="bc-icon">📺</div><div class="bc-name">Netflix India</div></div>
+    <div class="brand-card"><div class="bc-icon">🌿</div><div class="bc-name">Forest Essentials</div></div>
+    <div class="brand-card"><div class="bc-icon">✨</div><div class="bc-name">Naturals Salon</div></div>
+    <div class="brand-card"><div class="bc-icon">💎</div><div class="bc-name">Enrich Salon</div></div>
+  </div>
+  <div class="brand-panel" id="bp-beauty">
+    <div class="brand-card"><div class="bc-icon">💋</div><div class="bc-name">L'Oréal</div></div>
+    <div class="brand-card"><div class="bc-icon">🌸</div><div class="bc-name">Lakmé</div></div>
+    <div class="brand-card"><div class="bc-icon">🖤</div><div class="bc-name">MAC Cosmetics</div></div>
+    <div class="brand-card"><div class="bc-icon">🌹</div><div class="bc-name">Maybelline</div></div>
+    <div class="brand-card"><div class="bc-icon">💜</div><div class="bc-name">SUGAR Cosmetics</div></div>
+    <div class="brand-card"><div class="bc-icon">🌺</div><div class="bc-name">Colorbar</div></div>
+    <div class="brand-card"><div class="bc-icon">✨</div><div class="bc-name">Revlon</div></div>
+    <div class="brand-card"><div class="bc-icon">💆</div><div class="bc-name">Kaya Skin Clinic</div></div>
+    <div class="brand-card"><div class="bc-icon">✂️</div><div class="bc-name">Jawed Habib</div></div>
+    <div class="brand-card"><div class="bc-icon">✨</div><div class="bc-name">Naturals Salon</div></div>
+    <div class="brand-card"><div class="bc-icon">💎</div><div class="bc-name">Enrich Salon</div></div>
+    <div class="brand-card"><div class="bc-icon">💄</div><div class="bc-name">Faces Canada</div></div>
+  </div>
+  <div class="brand-panel" id="bp-hotel">
+    <div class="brand-card"><div class="bc-icon">🏨</div><div class="bc-name">Taj Hotels</div></div>
+    <div class="brand-card"><div class="bc-icon">🌟</div><div class="bc-name">ITC Hotels</div></div>
+    <div class="brand-card"><div class="bc-icon">👑</div><div class="bc-name">Oberoi Group</div></div>
+    <div class="brand-card"><div class="bc-icon">🏩</div><div class="bc-name">Marriott</div></div>
+    <div class="brand-card"><div class="bc-icon">🌴</div><div class="bc-name">Hyatt</div></div>
+    <div class="brand-card"><div class="bc-icon">🏯</div><div class="bc-name">Leela Palaces</div></div>
+    <div class="brand-card"><div class="bc-icon">💫</div><div class="bc-name">Four Seasons</div></div>
+    <div class="brand-card"><div class="bc-icon">✈️</div><div class="bc-name">Air India</div></div>
+    <div class="brand-card"><div class="bc-icon">🌏</div><div class="bc-name">IndiGo</div></div>
+    <div class="brand-card"><div class="bc-icon">🛎️</div><div class="bc-name">Radisson Hotels</div></div>
+  </div>
+  <div class="brand-panel" id="bp-wellness">
+    <div class="brand-card"><div class="bc-icon">🌺</div><div class="bc-name">VLCC Wellness</div></div>
+    <div class="brand-card"><div class="bc-icon">🌿</div><div class="bc-name">Forest Essentials</div></div>
+    <div class="brand-card"><div class="bc-icon">💆</div><div class="bc-name">Ananda Spa</div></div>
+    <div class="brand-card"><div class="bc-icon">🌊</div><div class="bc-name">Kairali Ayurvedic</div></div>
+    <div class="brand-card"><div class="bc-icon">🍃</div><div class="bc-name">Tattva Spa</div></div>
+    <div class="brand-card"><div class="bc-icon">🏋️</div><div class="bc-name">Cult Fit</div></div>
+    <div class="brand-card"><div class="bc-icon">🧬</div><div class="bc-name">HealthifyMe</div></div>
+    <div class="brand-card"><div class="bc-icon">🧘</div><div class="bc-name">Wellness Clinics</div></div>
+  </div>
+  <div class="brand-panel" id="bp-media">
+    <div class="brand-card"><div class="bc-icon">🎬</div><div class="bc-name">Bollywood Studios</div></div>
+    <div class="brand-card"><div class="bc-icon">📺</div><div class="bc-name">Netflix India</div></div>
+    <div class="brand-card"><div class="bc-icon">🎭</div><div class="bc-name">Amazon Prime</div></div>
+    <div class="brand-card"><div class="bc-icon">🌟</div><div class="bc-name">Star Network</div></div>
+    <div class="brand-card"><div class="bc-icon">📸</div><div class="bc-name">Filmfare</div></div>
+    <div class="brand-card"><div class="bc-icon">👗</div><div class="bc-name">Vogue India</div></div>
+    <div class="brand-card"><div class="bc-icon">🎤</div><div class="bc-name">Music Productions</div></div>
+    <div class="brand-card"><div class="bc-icon">📷</div><div class="bc-name">Fashion Studios</div></div>
+  </div>
+  <div class="brand-panel" id="bp-retail">
+    <div class="brand-card"><div class="bc-icon">💅</div><div class="bc-name">Nykaa</div></div>
+    <div class="brand-card"><div class="bc-icon">🛍️</div><div class="bc-name">Myntra</div></div>
+    <div class="brand-card"><div class="bc-icon">🛒</div><div class="bc-name">Flipkart</div></div>
+    <div class="brand-card"><div class="bc-icon">📦</div><div class="bc-name">Amazon India</div></div>
+    <div class="brand-card"><div class="bc-icon">🌐</div><div class="bc-name">Purplle</div></div>
+    <div class="brand-card"><div class="bc-icon">🌸</div><div class="bc-name">Sephora India</div></div>
+    <div class="brand-card"><div class="bc-icon">✨</div><div class="bc-name">Reliance Retail</div></div>
+    <div class="brand-card"><div class="bc-icon">💊</div><div class="bc-name">Pharmeasy</div></div>
+  </div>
+  <div class="place-stats reveal">
+    <div class="ps-box"><div class="ps-num">95%</div><div class="ps-lbl">Students placed within 3 months of graduation</div></div>
+    <div class="ps-box"><div class="ps-num">₹3.2L</div><div class="ps-lbl">Average starting salary for fresh graduates</div></div>
+    <div class="ps-box"><div class="ps-num">200+</div><div class="ps-lbl">Active hiring partner organizations</div></div>
+    <div class="ps-box"><div class="ps-num">30+</div><div class="ps-lbl">Countries where alumni are currently working</div></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     TESTIMONIALS
+══════════════════════════════════ -->
+<section id="testimonials" class="section">
+  <div class="testi-header reveal">
+    <span class="stag">Student Stories</span>
+    <h2 class="sh2 light">What Our <em>Alumni</em> Say</h2>
+  </div>
+  <div class="testi-grid">
+    <div class="tcard reveal"><div class="tstars">★★★★★</div><p class="tquote">"GlowCraft completely transformed my career. Within 3 months of graduating, I was working with a top Bollywood production house. The faculty's connections are incredible."</p><div class="tauthor"><div class="tavatar">PR</div><div><div class="tname">Priya Rathore</div><div class="trole">Makeup Artistry · Delhi → Bollywood</div></div></div></div>
+    <div class="tcard reveal" style="transition-delay:.12s"><div class="tstars">★★★★★</div><p class="tquote">"The nutrition programme is incredibly comprehensive. I now run my own wellness clinic. The practical training at GlowCraft made all the difference in my career."</p><div class="tauthor"><div class="tavatar" style="background:linear-gradient(135deg,var(--g1),var(--rose))">SM</div><div><div class="tname">Sandhya Mehta</div><div class="trole">Nutrition · Mumbai → Wellness Clinic Owner</div></div></div></div>
+    <div class="tcard reveal" style="transition-delay:.24s"><div class="tstars">★★★★★</div><p class="tquote">"I came in with zero experience. Today I own two salons in Bangalore. The placement support was exceptional and my mentor still guides me to this day."</p><div class="tauthor"><div class="tavatar" style="background:linear-gradient(135deg,var(--rose),var(--g1))">AK</div><div><div class="tname">Ananya Kumar</div><div class="trole">Hair Dressing · Bangalore → 2 Salon Branches</div></div></div></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     INSTITUTE LOCATOR
+══════════════════════════════════ -->
+<section id="locator" class="section section-ink">
+  <span class="stag">Institute Locator</span>
+  <h2 class="sh2 light">Find a GlowCraft Centre<br><em>Near You</em></h2>
+  <div class="locator-grid">
+    <div>
+      <div class="loc-search-box">
+        <div class="loc-search-row">
+          <input class="loc-input" type="text" placeholder="🔍  Search city or area..." id="locSearch" oninput="filterLocations()">
+          <button class="loc-btn">Search</button>
+        </div>
+        <div class="loc-state-tabs" id="stateTabs">
+          <button class="lst active" onclick="filterState(this,'all')">All States</button>
+          <button class="lst" onclick="filterState(this,'delhi')">Delhi/NCR</button>
+          <button class="lst" onclick="filterState(this,'mh')">Maharashtra</button>
+          <button class="lst" onclick="filterState(this,'ka')">Karnataka</button>
+          <button class="lst" onclick="filterState(this,'tn')">Tamil Nadu</button>
+          <button class="lst" onclick="filterState(this,'up')">Uttar Pradesh</button>
+        </div>
+        <div class="loc-list" id="locList"></div>
+      </div>
+    </div>
+    <div class="map-container">
+      <div class="map-dots" id="mapDots"></div>
+      <div class="map-placeholder">
+        <span class="map-icon">🗺️</span>
+        <p>Interactive Institute Map<br><span style="font-size:.75rem;color:rgba(253,247,238,.3)">Select a city to view location details</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     STUDENT LOGIN
+══════════════════════════════════ -->
+<section id="student-login" class="section">
+  <div class="login-grid">
+    <div class="login-visual reveal-left">
+      <img src="https://images.pexels.com/photos/3997991/pexels-photo-3997991.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Student">
+      <div class="login-visual-ov"></div>
+      <div style="position:absolute;bottom:32px;left:32px;right:32px;z-index:2">
+        <div style="background:rgba(12,9,5,.7);border:1px solid var(--border);border-radius:14px;padding:20px;backdrop-filter:blur(10px)">
+          <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--g2);margin-bottom:6px">Access Your Learning Portal</div>
+          <div style="font-size:.78rem;color:rgba(253,247,238,.4);line-height:1.6">Course materials, attendance, certificates, placement updates & more — all in one place.</div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal" style="transition-delay:.2s">
+      <span class="stag">Student Login</span>
+      <div class="login-card">
+        <div class="lc-title">Welcome Back</div>
+        <div class="lc-sub">Login to your student dashboard to access courses, results & more.</div>
+        <div class="lc-tabs">
+          <button class="lc-tab active" onclick="switchLoginTab(this,'student')">Student</button>
+          <button class="lc-tab" onclick="switchLoginTab(this,'alumni')">Alumni</button>
+          <button class="lc-tab" onclick="switchLoginTab(this,'faculty')">Faculty</button>
+        </div>
+        <div class="lc-form" id="loginForm">
+          <div class="lc-fg"><label>Student ID / Email</label><input type="text" placeholder="student@glowcraft.in"></div>
+          <div class="lc-fg"><label>Password</label><input type="password" placeholder="••••••••"></div>
+          <div class="lc-forgot"><a href="#" style="color:var(--g2)">Forgot Password?</a></div>
+          <button class="lc-submit" onclick="handleLogin()">Login to Portal →</button>
+          <div class="lc-divider">or</div>
+          <div class="lc-register">New student? <a href="#enquiry">Register here</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     ENQUIRY / FREE DEMO CLASS
+══════════════════════════════════ -->
+<section id="enquiry" class="section">
+  <div class="enquiry-grid">
+    <div class="enq-left reveal-left">
+      <span class="stag">Enquiry</span>
+      <h2 class="sh2 light">Book A <em>FREE</em><br>Demo Class Now!</h2>
+      <p style="color:rgba(253,247,238,.45);font-size:.9rem;line-height:1.8;margin-top:16px">Fill in your details and our expert counsellor will call you within 30 minutes. Zero pressure, 100% guidance.</p>
+      <div class="enq-promises">
+        <div class="enq-promise"><div class="ep-dot">✓</div><div class="ep-text">Free 1-hour demo class with a certified expert instructor at your nearest centre</div></div>
+        <div class="enq-promise"><div class="ep-dot">✓</div><div class="ep-text">Personalised course roadmap designed for your specific goals and budget</div></div>
+        <div class="enq-promise"><div class="ep-dot">✓</div><div class="ep-text">Scholarship options & easy EMI payment plans available for all courses</div></div>
+        <div class="enq-promise"><div class="ep-dot">✓</div><div class="ep-text">Campus tour at your nearest GlowCraft centre — see the facilities first-hand</div></div>
+        <div class="enq-promise"><div class="ep-dot">✓</div><div class="ep-text">100% placement assistance* for eligible graduating students</div></div>
+      </div>
+    </div>
+    <div class="enq-form-box reveal" style="transition-delay:.2s">
+      <div class="enq-form-title">Send Your Enquiry</div>
+      <form id="enquiryForm">
+        <div class="efg-row">
+          <div class="efg"><label>Title</label>
+            <select id="eq-title"><option>Mr.</option><option>Ms.</option><option>Dr.</option></select>
+          </div>
+          <div class="efg"><label>Full Name *</label><input type="text" id="eq-name" placeholder="Your full name" required></div>
+        </div>
+        <div class="efg-row">
+          <div class="efg"><label>Mobile *</label><input type="tel" id="eq-phone" placeholder="+91 XXXXX XXXXX" required></div>
+          <div class="efg"><label>Email</label><input type="email" id="eq-email" placeholder="you@email.com"></div>
+        </div>
+        <div class="efg"><label>Interested Course *</label>
+          <select id="eq-course" required>
+            <option value="">Select Interested Course</option>
+            <option>Aesthetics / Skin Care</option>
+            <option>Cosmetology / Esthiology</option>
+            <option>Hair Technology</option>
+            <option>Makeup Artistry</option>
+            <option>Nutrition Science</option>
+            <option>Spa Therapy</option>
+            <option>Nail Artistry</option>
+            <option>Faculty Development Program</option>
+            <option>Nutritional Gynecology (Online)</option>
+            <option>Diabetes Educator (Online)</option>
+            <option>Digital Marketing (Online)</option>
+          </select>
+        </div>
+        <div class="efg"><label>Preferred Institute Location</label>
+          <select id="eq-location">
+            <option value="">Select Institute Location</option>
+            <optgroup label="Delhi / NCR">
+              <option>Delhi/NCR – Dwarka</option>
+              <option>Delhi/NCR – Faridabad</option>
+              <option>Delhi/NCR – Ghaziabad</option>
+              <option>Delhi/NCR – Greater Noida</option>
+              <option>Delhi/NCR – Gurugram Sec-14</option>
+              <option>Delhi/NCR – Gurugram Sec-49</option>
+              <option>Delhi/NCR – Janakpuri</option>
+              <option>Delhi/NCR – Lajpat Nagar</option>
+              <option>Delhi/NCR – Noida</option>
+            </optgroup>
+            <optgroup label="Maharashtra">
+              <option>Mumbai – Borivali</option>
+              <option>Mumbai – Kalyan</option>
+              <option>Mumbai – Vashi (Navi Mumbai)</option>
+              <option>Pune – Shivaji Nagar</option>
+              <option>Pune – Akurdi</option>
+              <option>Nashik</option>
+              <option>Aurangabad</option>
+            </optgroup>
+            <optgroup label="Karnataka">
+              <option>Bangalore – HSR Layout</option>
+              <option>Bangalore – Jayanagar</option>
+              <option>Bangalore – Rajaji Nagar</option>
+              <option>Bangalore – RR Nagar</option>
+            </optgroup>
+            <optgroup label="Tamil Nadu">
+              <option>Chennai – Adyar</option>
+              <option>Chennai – Anna Nagar</option>
+              <option>Coimbatore</option>
+              <option>Madurai</option>
+            </optgroup>
+            <optgroup label="Uttar Pradesh">
+              <option>Lucknow – Hazratganj</option>
+              <option>Lucknow – Indira Nagar</option>
+              <option>Kanpur</option>
+              <option>Varanasi</option>
+              <option>Agra</option>
+            </optgroup>
+            <optgroup label="Other States">
+              <option>Hyderabad – Gachibowli</option>
+              <option>Hyderabad – Kukatpally</option>
+              <option>Kochi</option>
+              <option>Chandigarh</option>
+              <option>Jaipur</option>
+              <option>Patna</option>
+              <option>Bhopal</option>
+              <option>Ahmedabad</option>
+            </optgroup>
+          </select>
+        </div>
+        <div class="efg-row">
+          <div class="efg"><label>Highest Qualification</label>
+            <select id="eq-qual">
+              <option value="">Select Qualification</option>
+              <option>Less than 8th</option>
+              <option>8th class</option>
+              <option>10th class</option>
+              <option>12th class</option>
+              <option>Graduation</option>
+              <option>Post Graduation</option>
+            </select>
+          </div>
+          <div class="efg"><label>I Want to Join For</label>
+            <select id="eq-purpose">
+              <option>Business</option>
+              <option>To Go Abroad</option>
+              <option>Hobby</option>
+              <option>Job</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="enq-submit">✦ Book My FREE Demo Class Now</button>
+      </form>
+      <div class="enq-success" id="enqSuccess">
+        <span class="es-icon">🎉</span>
+        <h3>You're All Set!</h3>
+        <p>Our counsellor will call you within <strong style="color:var(--g2)">30 minutes</strong>.<br>Check your email/SMS for confirmation details.</p>
+        <a href="#courses" class="btn-outline" style="margin-top:24px;display:inline-flex">Explore Courses →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     CERTIFICATION PARTNERS
+══════════════════════════════════ -->
+<div id="certifications">
+  <div class="cert-head">
+    <span class="stag">Certification Partners</span>
+    <h2 class="sh2 light">Globally Recognised <em>Credentials</em></h2>
+  </div>
+  <div class="cert-grid">
+    <div class="cert-item reveal"><div class="cert-icon">🏛️</div><div class="cert-name">IAO International</div></div>
+    <div class="cert-item reveal" style="transition-delay:.06s"><div class="cert-icon">🇮🇳</div><div class="cert-name">Skill India / NSDC</div></div>
+    <div class="cert-item reveal" style="transition-delay:.12s"><div class="cert-icon">🎓</div><div class="cert-name">UGC Recognised</div></div>
+    <div class="cert-item reveal" style="transition-delay:.18s"><div class="cert-icon">🌍</div><div class="cert-name">CIDESCO</div></div>
+    <div class="cert-item reveal" style="transition-delay:.24s"><div class="cert-icon">💼</div><div class="cert-name">City & Guilds</div></div>
+    <div class="cert-item reveal" style="transition-delay:.3s"><div class="cert-icon">⭐</div><div class="cert-name">VLCC Certified</div></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     SKILL INDIA BANNER
+══════════════════════════════════ -->
+<div id="skill-india">
+  <div class="si-badge">🇮🇳 Skill India Initiative</div>
+  <div class="si-text">GlowCraft Institute is a proud partner of the <strong>National Skill Development Corporation (NSDC)</strong> and the <strong>Skill India Mission</strong>, providing vocational training to youth across India with 50,000+ scholarships awarded.</div>
+  <a href="#enquiry" class="btn-gold" style="font-size:.8rem;padding:11px 24px">Apply for Scholarship →</a>
+</div>
+
+<!-- ══════════════════════════════════
+     CAREERS
+══════════════════════════════════ -->
+<section id="careers" class="section">
+  <div class="careers-intro reveal">
+    <span class="stag">Career at GlowCraft</span>
+    <h2 class="sh2 light">Join Our <em>Team</em></h2>
+    <p>We're always looking for passionate beauty professionals and educators to join our growing family. Shape the next generation of beauty professionals with us.</p>
+  </div>
+  <div class="jobs-grid">
+    <div class="job-card reveal">
+      <div class="job-header">
+        <div class="job-icon">💄</div>
+        <div class="job-badges"><span class="job-badge hot">🔥 Urgent</span><span class="job-badge">Full-time</span></div>
+      </div>
+      <div class="job-title">Senior Makeup Trainer</div>
+      <div class="job-dept">Education & Training Department</div>
+      <div class="job-desc">Teach professional makeup artistry to students across bridal, editorial and film tracks. Min. 3 years industry experience required.</div>
+      <div class="job-footer"><span class="job-location">📍 Delhi NCR + 5 locations</span><button class="job-apply" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Apply Now</button></div>
+    </div>
+    <div class="job-card reveal" style="transition-delay:.1s">
+      <div class="job-header">
+        <div class="job-icon">✂️</div>
+        <div class="job-badges"><span class="job-badge">Full-time</span><span class="job-badge">Multiple</span></div>
+      </div>
+      <div class="job-title">Hair Technology Instructor</div>
+      <div class="job-dept">Education & Training Department</div>
+      <div class="job-desc">Advanced hair colouring and cutting techniques trainer. International certification preferred. Strong portfolio required.</div>
+      <div class="job-footer"><span class="job-location">📍 Mumbai, Bangalore, Hyderabad</span><button class="job-apply" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Apply Now</button></div>
+    </div>
+    <div class="job-card reveal" style="transition-delay:.2s">
+      <div class="job-header">
+        <div class="job-icon">📊</div>
+        <div class="job-badges"><span class="job-badge hot">🔥 Hot</span><span class="job-badge">Full-time</span></div>
+      </div>
+      <div class="job-title">Admission Counsellor</div>
+      <div class="job-dept">Student Services</div>
+      <div class="job-desc">Guide prospective students through course selection, fee structure and enrollment. Excellent communication skills essential.</div>
+      <div class="job-footer"><span class="job-location">📍 Pan India – 20+ locations</span><button class="job-apply" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Apply Now</button></div>
+    </div>
+    <div class="job-card reveal" style="transition-delay:.3s">
+      <div class="job-header">
+        <div class="job-icon">🌿</div>
+        <div class="job-badges"><span class="job-badge">Full-time</span></div>
+      </div>
+      <div class="job-title">Skin & Aesthetics Trainer</div>
+      <div class="job-dept">Education & Training Department</div>
+      <div class="job-desc">Dermatology-backed skin science educator. Knowledge of advanced treatments including peels, RF and laser fundamentals preferred.</div>
+      <div class="job-footer"><span class="job-location">📍 Chennai, Kochi, Hyderabad</span><button class="job-apply" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Apply Now</button></div>
+    </div>
+  </div>
+  <div class="careers-cta reveal">
+    <h3>Don't see your role listed?</h3>
+    <p>We're always interested in meeting talented professionals. Send us your portfolio and CV.</p>
+    <a href="#contact" class="btn-gold">Send Your Resume →</a>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     BE BEAUTIFUL / BLOG
+══════════════════════════════════ -->
+<section id="blog" class="section section-ink">
+  <div style="text-align:center;margin-bottom:0">
+    <span class="stag">Be Beautiful</span>
+    <h2 class="sh2 light">Beauty Tips & <em>Wellness</em> Reads</h2>
+  </div>
+  <div class="blog-grid">
+    <div class="blog-card reveal">
+      <div class="blog-img"><img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Hair Care"></div>
+      <div class="blog-body">
+        <span class="blog-category">Hair Care</span>
+        <div class="blog-title">Essential Summer Hair Care Routine for Healthy, Shiny Locks</div>
+        <div class="blog-excerpt">Summer has set in and it is time of the year you need to take extra care of your hair. Here's what our expert trainers recommend...</div>
+        <div class="blog-footer"><span>2 days ago</span><span class="blog-read">Read More →</span></div>
+      </div>
+    </div>
+    <div class="blog-card reveal" style="transition-delay:.1s">
+      <div class="blog-img"><img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Nutrition"></div>
+      <div class="blog-body">
+        <span class="blog-category">Nutrition</span>
+        <div class="blog-title">Health & Kiwi Fruit: The Beauty Superfood You're Missing</div>
+        <div class="blog-excerpt">As you all know, how beneficial it is to eat fruits for our health. Kiwi is packed with Vitamin C and antioxidants that transform skin...</div>
+        <div class="blog-footer"><span>3 days ago</span><span class="blog-read">Read More →</span></div>
+      </div>
+    </div>
+    <div class="blog-card reveal" style="transition-delay:.2s">
+      <div class="blog-img"><img src="https://images.pexels.com/photos/3985329/pexels-photo-3985329.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Skin"></div>
+      <div class="blog-body">
+        <span class="blog-category">Skin Care</span>
+        <div class="blog-title">Aloe Vera: Nature's Most Versatile Beauty Ingredient</div>
+        <div class="blog-excerpt">Aloe Vera is a plant that has thick leaves with a gel-like substance inside them. Our skin expert explains 7 ways to use it daily...</div>
+        <div class="blog-footer"><span>5 days ago</span><span class="blog-read">Read More →</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FRANCHISE
+══════════════════════════════════ -->
+<div id="franchise">
+  <div class="franchise-inner">
+    <span class="stag">Franchise Opportunity</span>
+    <h2 class="sh2 light">Own a <em>GlowCraft</em><br>Franchise</h2>
+    <p>Join India's fastest growing beauty education network. Low investment, high returns, proven business model with complete support from our corporate team.</p>
+    <div class="franchise-stats">
+      <div class="fr-stat"><div class="fr-stat-num">100+</div><div class="fr-stat-lbl">Active Franchises</div></div>
+      <div class="fr-stat"><div class="fr-stat-num">75+</div><div class="fr-stat-lbl">Cities Covered</div></div>
+      <div class="fr-stat"><div class="fr-stat-num">₹8L</div><div class="fr-stat-lbl">Avg. Monthly Revenue</div></div>
+      <div class="fr-stat"><div class="fr-stat-num">18mo</div><div class="fr-stat-lbl">Avg. Breakeven</div></div>
+    </div>
+    <a href="#contact" class="btn-gold">Enquire for Franchise →</a>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════
+     CONTACT US
+══════════════════════════════════ -->
+<section id="contact" class="section">
+  <span class="stag">Contact Us</span>
+  <h2 class="sh2 light">Get in <em>Touch</em></h2>
+  <div class="contact-grid">
+    <div class="contact-info reveal-left">
+      <div class="ci-card">
+        <div class="ci-icon">🏢</div>
+        <div><div class="ci-label">Corporate Office</div><div class="ci-value">2nd Floor, Magnum City Centre, Sector 63A,<br>Golf Course Extension Road,<br>Gurugram, Haryana – 122011</div></div>
+      </div>
+      <div class="ci-card">
+        <div class="ci-icon">📞</div>
+        <div><div class="ci-label">Toll Free Helpline</div><div class="ci-value">1800-11-8522<br><span style="font-size:.75rem;color:var(--muted)">Mon–Sat: 9:30 AM – 6:30 PM</span></div></div>
+      </div>
+      <div class="ci-card">
+        <div class="ci-icon">✉️</div>
+        <div><div class="ci-label">Email</div><div class="ci-value"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f49c9198989bb493989b839786959280da9d9a">[email&#160;protected]</a><br><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="1b7a7f76726868727475685b7c77746c78697a7d6f357275">[email&#160;protected]</a></div></div>
+      </div>
+      <div class="ci-card">
+        <div class="ci-icon">🌐</div>
+        <div><div class="ci-label">Social Media</div><div class="ci-value" style="display:flex;gap:12px;margin-top:4px">
+          <a href="#" style="color:var(--g2)">Instagram</a>
+          <a href="#" style="color:var(--g2)">Facebook</a>
+          <a href="#" style="color:var(--g2)">YouTube</a>
+          <a href="#" style="color:var(--g2)">LinkedIn</a>
+        </div></div>
+      </div>
+    </div>
+    <div class="contact-form-box reveal" style="transition-delay:.2s">
+      <h3>Send Us a Message</h3>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div class="efg"><label>Full Name</label><input class="lc-fg input" type="text" placeholder="Your Name" style="background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:9px;padding:12px 16px;color:var(--cream);font-family:'Syne',sans-serif;font-size:.87rem;outline:none;width:100%;transition:.3s"></div>
+        <div class="efg"><label>Email</label><input type="email" placeholder="your@email.com" style="background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:9px;padding:12px 16px;color:var(--cream);font-family:'Syne',sans-serif;font-size:.87rem;outline:none;width:100%;transition:.3s"></div>
+        <div class="efg"><label>Subject</label>
+          <select style="background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:9px;padding:12px 16px;color:var(--cream);font-family:'Syne',sans-serif;font-size:.87rem;outline:none;width:100%;transition:.3s">
+            <option value="" style="background:var(--ink3)">Select Subject</option>
+            <option style="background:var(--ink3)">Course Enquiry</option>
+            <option style="background:var(--ink3)">Franchise Enquiry</option>
+            <option style="background:var(--ink3)">Career / Jobs</option>
+            <option style="background:var(--ink3)">Student Support</option>
+            <option style="background:var(--ink3)">Feedback</option>
+          </select>
+        </div>
+        <div class="efg"><label>Message</label><textarea rows="4" placeholder="Your message here..." style="background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:9px;padding:12px 16px;color:var(--cream);font-family:'Syne',sans-serif;font-size:.87rem;outline:none;width:100%;resize:vertical;transition:.3s"></textarea></div>
+        <button class="enq-submit" type="button" onclick="toast('Thank you! We\'ll get back to you within 24 hours.')">Send Message →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     FOOTER
+══════════════════════════════════ -->
+<footer>
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <span class="logo-f">GlowCraft<sup style="font-size:.45em;color:var(--rose)">®</sup></span>
+      <p>India's leading institute of beauty & nutrition. Shaping careers for 30+ years across 100+ centres in 75+ cities nationwide.</p>
+      <div class="foot-contacts">
+        <a href="tel:18001118522">📞 1800-11-8522 (Toll Free)</a>
+        <a href="/cdn-cgi/l/email-protection#a8c0cdc4c4c7e8cfc4c7dfcbdac9cedc86c1c6">✉️ <span class="__cf_email__" data-cfemail="3b535e5757547b5c57544c58495a5d4f155255">[email&#160;protected]</span></a>
+        <a href="#">📍 Gurugram, Haryana – 122011</a>
+        <a href="#">🕐 Mon–Sat: 9:30 AM – 6:30 PM</a>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h4>Courses & Workshops</h4>
+      <ul>
+        <li><a href="#" onclick="openCourse('skin');return false">Aesthetics</a></li>
+        <li><a href="#" onclick="openCourse('hair');return false">Hair Dressing</a></li>
+        <li><a href="#" onclick="openCourse('makeup');return false">Makeup Artistry</a></li>
+        <li><a href="#" onclick="openCourse('nutrition');return false">Nutrition</a></li>
+        <li><a href="#" onclick="openCourse('spa');return false">Spa Therapies</a></li>
+        <li><a href="#" onclick="openCourse('esthio');return false">Esthiology</a></li>
+        <li><a href="#courses">Online Courses</a></li>
+        <li><a href="#courses">Degree Courses</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Student</h4>
+      <ul>
+        <li><a href="#certifications">Certification Partners</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#placement">Placements</a></li>
+        <li><a href="#student-login">Student Login</a></li>
+        <li><a href="#">Cert. Validation</a></li>
+        <li><a href="#">Feedback</a></li>
+        <li><a href="#">FAQ's</a></li>
+        <li><a href="#">Gallery</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Other</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#franchise">Franchise</a></li>
+        <li><a href="#careers">Careers</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#locator">Institute Locator</a></li>
+        <li><a href="#blog">Blogs / News</a></li>
+        <li><a href="#">Media Section</a></li>
+        <li><a href="admin.html">🔒 Admin Panel</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>VLCC Businesses</h4>
+      <ul>
+        <li><a href="#">VLCC Wellness</a></li>
+        <li><a href="#">VLCC Personal Care</a></li>
+        <li><a href="#">VLCC Wellscience</a></li>
+      </ul>
+      <h4 style="margin-top:24px">Legal</h4>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <p>© 2025 GlowCraft Institute of Beauty & Nutrition. All rights reserved. *Placement assistance subject to eligibility criteria.</p>
+    <div class="foot-socials">
+      <a class="fsoc" href="#" title="YouTube">▶</a>
+      <a class="fsoc" href="#" title="Facebook">f</a>
+      <a class="fsoc" href="#" title="Instagram">◻</a>
+      <a class="fsoc" href="#" title="LinkedIn">in</a>
+      <a class="fsoc" href="#" title="WhatsApp">💬</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FAB -->
+<a class="wa-fab" href="https://api.whatsapp.com/send?phone=911234567890&text=Hi, I want to know more about GlowCraft courses" target="_blank">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  WhatsApp Us
+</a>
+
+<!-- Main JS -->
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
